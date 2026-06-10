@@ -1,4 +1,4 @@
-# Portafolio para reclutadores
+# Portafolio Jefferson Edwin
 
 Sitio estatico aislado de los proyectos originales. No instala dependencias y se puede abrir directamente con el navegador.
 
@@ -6,7 +6,7 @@ Sitio estatico aislado de los proyectos originales. No instala dependencias y se
 
 1. Abre `index.html` para revisar el resultado local.
 2. Edita `script.js` y completa `github`, `linkedin`, `email`, `cv`, `repo` y `demo` solo con URLs publicas.
-3. Agrega tu foto como `assets/profile.jpg`. Si no existe, se muestra un avatar temporal.
+3. Agrega o reemplaza tu foto como `assets/profile.png`. Si no existe, se muestra un avatar temporal.
 4. Publica unicamente esta carpeta como sitio estatico. No necesitas subir todas las carpetas dentro del portafolio.
 5. Si un proyecto aun no tiene repositorio publico, deja `repo` vacio y usa la explicacion tecnica de la tarjeta.
 
