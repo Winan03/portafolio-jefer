@@ -224,7 +224,7 @@ const portfolioConfig = {
       links: { repo: "", demo: "" }
     },
     {
-      title: "PrismaCam MVP",
+      title: "Monitor de Camaras USB/IP",
       type: "Preview de camaras",
       category: ["iot"],
       accent: "#7b4a33",
@@ -247,7 +247,7 @@ const portfolioConfig = {
         "Snapshot, timestamp alternable y mute de audio."
       ],
       results: [
-        "Ejecutable generado como PrismaCamMVP.exe.",
+        "Ejecutable Windows generado para distribucion local.",
         "Snapshots guardados localmente.",
         "Soporte para fuentes USB e IP.",
         "Configuracion persistente en camera_sources.json."
