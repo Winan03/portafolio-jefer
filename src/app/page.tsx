@@ -4,8 +4,6 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { A11yMenu } from "@/components/A11yMenu";
 import { HeroVisual } from "@/components/HeroVisual";
 
-export const revalidate = 0; // Para ver cambios en desarrollo inmediatamente
-
 export default async function Home() {
   const result = await db.execute("SELECT * FROM projects");
   const projects = result.rows.map((row) => ({
